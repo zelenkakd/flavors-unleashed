@@ -2,7 +2,6 @@
   "replace": false,
   "values": [
     "minecraft:cooked_beef",
-    "minecraft:suspicious_stew",
-    "minecraft:baked_potato"
+    "minecraft:suspicious_stew"
   ]
 }

@@ -140,5 +140,130 @@ public class Config {
             .translation("flavors_unleashed.configuration.rottenRaw3PoisonAmplifier")
             .defineInRange("rottenRaw3PoisonAmplifier", 0, 0, 4);
 
+    public static final ModConfigSpec.DoubleValue TIER_2_DURATION_MULTIPLIER = BUILDER
+            .comment("Tier 2 duration multiplier.")
+            .translation("flavors_unleashed.configuration.tier2DurationMultiplier")
+            .defineInRange("tier2DurationMultiplier", 1.5, 1.0, 5.0);
+
+    public static final ModConfigSpec.DoubleValue TIER_3_DURATION_MULTIPLIER = BUILDER
+            .comment("Tier 3 duration multiplier.")
+            .translation("flavors_unleashed.configuration.tier3DurationMultiplier")
+            .defineInRange("tier3DurationMultiplier", 2.0, 1.0, 10.0);
+
+    public static final ModConfigSpec.IntValue TIER_2_AMPLIFIER_BONUS = BUILDER
+            .comment("Tier 2 amplifier bonus for scalable effects.")
+            .translation("flavors_unleashed.configuration.tier2AmplifierBonus")
+            .defineInRange("tier2AmplifierBonus", 1, 0, 4);
+
+    public static final ModConfigSpec.IntValue TIER_3_AMPLIFIER_BONUS = BUILDER
+            .comment("Tier 3 amplifier bonus for scalable effects.")
+            .translation("flavors_unleashed.configuration.tier3AmplifierBonus")
+            .defineInRange("tier3AmplifierBonus", 2, 0, 4);
+
+    public static final ModConfigSpec.DoubleValue TIER_2_SPICY_DAMAGE_MULTIPLIER = BUILDER
+            .comment("Tier 2 spicy damage multiplier.")
+            .translation("flavors_unleashed.configuration.tier2SpicyDamageMultiplier")
+            .defineInRange("tier2SpicyDamageMultiplier", 1.5, 1.0, 5.0);
+
+    public static final ModConfigSpec.DoubleValue TIER_3_SPICY_DAMAGE_MULTIPLIER = BUILDER
+            .comment("Tier 3 spicy damage multiplier.")
+            .translation("flavors_unleashed.configuration.tier3SpicyDamageMultiplier")
+            .defineInRange("tier3SpicyDamageMultiplier", 2.0, 1.0, 5.0);
+
+    public static final ModConfigSpec.BooleanValue SOUR_ENABLED = BUILDER
+            .comment("Enable sour effects.")
+            .translation("flavors_unleashed.configuration.sourEnabled")
+            .define("sourEnabled", true);
+
+    public static final ModConfigSpec.IntValue SOUR_HASTE_DURATION_SECONDS = BUILDER
+            .comment("Haste duration in seconds.")
+            .translation("flavors_unleashed.configuration.sourHasteDurationSeconds")
+            .defineInRange("sourHasteDurationSeconds", 20, 1, 300);
+
+    public static final ModConfigSpec.IntValue SOUR_HASTE_AMPLIFIER = BUILDER
+            .comment("Haste level minus one.")
+            .translation("flavors_unleashed.configuration.sourHasteAmplifier")
+            .defineInRange("sourHasteAmplifier", 0, 0, 4);
+
+    public static final ModConfigSpec.IntValue SOUR_WEAKNESS_DURATION_SECONDS = BUILDER
+            .comment("Weakness duration in seconds. 0 disables Weakness.")
+            .translation("flavors_unleashed.configuration.sourWeaknessDurationSeconds")
+            .defineInRange("sourWeaknessDurationSeconds", 6, 0, 300);
+
+    public static final ModConfigSpec.IntValue SOUR_WEAKNESS_AMPLIFIER = BUILDER
+            .comment("Weakness level minus one. Fixed across tiers.")
+            .translation("flavors_unleashed.configuration.sourWeaknessAmplifier")
+            .defineInRange("sourWeaknessAmplifier", 0, 0, 4);
+
+    public static final ModConfigSpec.BooleanValue BITTER_ENABLED = BUILDER
+            .comment("Enable bitter cleansing.")
+            .translation("flavors_unleashed.configuration.bitterEnabled")
+            .define("bitterEnabled", true);
+
+    public static final ModConfigSpec.IntValue BITTER_BASE_EFFECTS_REMOVED = BUILDER
+            .comment("Harmful effects removed at Tier 1. Higher tiers remove one additional effect per tier.")
+            .translation("flavors_unleashed.configuration.bitterBaseEffectsRemoved")
+            .defineInRange("bitterBaseEffectsRemoved", 1, 1, 5);
+
+    public static final ModConfigSpec.BooleanValue UMAMI_ENABLED = BUILDER
+            .comment("Enable umami effects.")
+            .translation("flavors_unleashed.configuration.umamiEnabled")
+            .define("umamiEnabled", true);
+
+    public static final ModConfigSpec.IntValue UMAMI_ABSORPTION_DURATION_SECONDS = BUILDER
+            .comment("Absorption duration in seconds.")
+            .translation("flavors_unleashed.configuration.umamiAbsorptionDurationSeconds")
+            .defineInRange("umamiAbsorptionDurationSeconds", 40, 1, 300);
+
+    public static final ModConfigSpec.IntValue UMAMI_ABSORPTION_AMPLIFIER = BUILDER
+            .comment("Absorption level minus one.")
+            .translation("flavors_unleashed.configuration.umamiAbsorptionAmplifier")
+            .defineInRange("umamiAbsorptionAmplifier", 0, 0, 4);
+
+    public static final ModConfigSpec.BooleanValue FRESH_ENABLED = BUILDER
+            .comment("Enable fresh effects.")
+            .translation("flavors_unleashed.configuration.freshEnabled")
+            .define("freshEnabled", true);
+
+    public static final ModConfigSpec.BooleanValue FRESH_EXTINGUISH_FIRE = BUILDER
+            .comment("Extinguish the entity when fresh applies.")
+            .translation("flavors_unleashed.configuration.freshExtinguishFire")
+            .define("freshExtinguishFire", true);
+
+    public static final ModConfigSpec.IntValue FRESH_FIRE_RESISTANCE_DURATION_SECONDS = BUILDER
+            .comment("Fire Resistance duration in seconds.")
+            .translation("flavors_unleashed.configuration.freshFireResistanceDurationSeconds")
+            .defineInRange("freshFireResistanceDurationSeconds", 15, 1, 300);
+
+    public static final ModConfigSpec.BooleanValue GLOWING_ENABLED = BUILDER
+            .comment("Enable glowing effects.")
+            .translation("flavors_unleashed.configuration.glowingEnabled")
+            .define("glowingEnabled", true);
+
+    public static final ModConfigSpec.IntValue GLOWING_DURATION_SECONDS = BUILDER
+            .comment("Glowing duration in seconds.")
+            .translation("flavors_unleashed.configuration.glowingDurationSeconds")
+            .defineInRange("glowingDurationSeconds", 20, 15, 300);
+
+    public static final ModConfigSpec.BooleanValue CONFLICTS_ENABLED = BUILDER
+            .comment("Enable same-item taste conflicts.")
+            .translation("flavors_unleashed.configuration.conflictsEnabled")
+            .define("conflictsEnabled", true);
+
+    public static final ModConfigSpec.BooleanValue ROTTEN_SUPPRESSES_OTHER_TASTES = BUILDER
+            .comment("Rotten or raw tastes suppress all other families.")
+            .translation("flavors_unleashed.configuration.rottenSuppressesOtherTastes")
+            .define("rottenSuppressesOtherTastes", true);
+
+    public static final ModConfigSpec.BooleanValue SPICY_FRESH_MUTUAL_CANCEL = BUILDER
+            .comment("Spicy and fresh cancel each other on the same item.")
+            .translation("flavors_unleashed.configuration.spicyFreshMutualCancel")
+            .define("spicyFreshMutualCancel", true);
+
+    public static final ModConfigSpec.BooleanValue METALLIC_ENABLED = BUILDER
+            .comment("Enable metallic flavor debuffs.")
+            .translation("flavors_unleashed.configuration.metallicEnabled")
+            .define("metallicEnabled", true);
+
     public static final ModConfigSpec SPEC = BUILDER.build();
 }

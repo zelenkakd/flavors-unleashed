@@ -1,0 +1,20 @@
+{
+  "id": "flavors_unleashed:chefs_balance",
+  "min_distinct": 3,
+  "forbidden": [
+    "rotten_raw",
+    "metallic"
+  ],
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration_ticks": 240,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:regeneration",
+      "duration_ticks": 80,
+      "amplifier": 0
+    }
+  ]
+}

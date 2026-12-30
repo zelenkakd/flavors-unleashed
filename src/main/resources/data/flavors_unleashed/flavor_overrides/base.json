@@ -1,0 +1,60 @@
+{
+  "items": {
+    "minecraft:suspicious_stew": {},
+    "minecraft:golden_apple": {
+      "sweet": 1,
+      "metallic": 1
+    },
+    "minecraft:enchanted_golden_apple": {
+      "sweet": 1,
+      "metallic": 2
+    },
+    "minecraft:golden_carrot": {
+      "metallic": 1
+    },
+    "minecraft:gold_ingot": {
+      "metallic": 1
+    },
+    "minecraft:gold_nugget": {
+      "metallic": 1
+    },
+    "minecraft:cod": {
+      "seafood": 1,
+      "rotten_raw": 1
+    },
+    "minecraft:salmon": {
+      "seafood": 1,
+      "rotten_raw": 1
+    },
+    "minecraft:tropical_fish": {
+      "seafood": 1,
+      "rotten_raw": 1
+    },
+    "minecraft:pufferfish": {
+      "seafood": 1,
+      "rotten_raw": 3
+    },
+    "minecraft:cooked_cod": {
+      "seafood": 1
+    },
+    "minecraft:cooked_salmon": {
+      "seafood": 1
+    },
+    "minecraft:poisonous_potato": {
+      "rotten_raw": 2
+    },
+    "minecraft:potato": {},
+    "minecraft:carrot": {},
+    "minecraft:pumpkin": {},
+    "minecraft:beetroot": {},
+    "minecraft:baked_potato": {},
+    "minecraft:wheat": {},
+    "minecraft:melon_seeds": {},
+    "minecraft:pumpkin_seeds": {},
+    "farmersdelight:tomato": {},
+    "farmersdelight:pumpkin_slice": {},
+    "farmersdelight:cabbage": {},
+    "farmersdelight:cabbage_leaf": {},
+    "farmersdelight:onion": {}
+  }
+}

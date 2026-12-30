@@ -1,0 +1,19 @@
+{
+  "id": "flavors_unleashed:sugar_rush",
+  "requires": {
+    "sweet": 1,
+    "spicy": 1
+  },
+  "effects": [
+    {
+      "effect": "minecraft:speed",
+      "duration_ticks": 200,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:hunger",
+      "duration_ticks": 100,
+      "amplifier": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "flavors_unleashed:hot_broth",
+  "requires": {
+    "spicy": 1
+  },
+  "any_of": [
+    {
+      "umami": 1
+    },
+    {
+      "salty": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration_ticks": 300,
+      "amplifier": 0
+    }
+  ],
+  "cancels": [
+    {
+      "flavor": "spicy",
+      "duration_multiplier": 0
+    }
+  ]
+}

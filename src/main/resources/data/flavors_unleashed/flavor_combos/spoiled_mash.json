@@ -1,0 +1,26 @@
+{
+  "id": "flavors_unleashed:spoiled_mash",
+  "requires": {
+    "rotten_raw": 1
+  },
+  "any_of": [
+    {
+      "sweet": 1
+    },
+    {
+      "spicy": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect": "minecraft:nausea",
+      "duration_ticks": 80,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:hunger",
+      "duration_ticks": 120,
+      "amplifier": 1
+    }
+  ]
+}

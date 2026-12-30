@@ -1,0 +1,19 @@
+{
+  "id": "flavors_unleashed:toxic_metal",
+  "requires": {
+    "rotten_raw": 1,
+    "metallic": 1
+  },
+  "effects": [
+    {
+      "effect": "minecraft:poison",
+      "duration_ticks": 100,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:slowness",
+      "duration_ticks": 120,
+      "amplifier": 0
+    }
+  ]
+}

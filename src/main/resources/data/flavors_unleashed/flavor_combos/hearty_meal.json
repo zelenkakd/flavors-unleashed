@@ -1,0 +1,14 @@
+{
+  "id": "flavors_unleashed:hearty_meal",
+  "requires": {
+    "umami": 1,
+    "salty": 1
+  },
+  "effects": [
+    {
+      "effect": "minecraft:resistance",
+      "duration_ticks": 240,
+      "amplifier": 0
+    }
+  ]
+}

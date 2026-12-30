@@ -1,0 +1,14 @@
+{
+  "id": "flavors_unleashed:sea_breeze",
+  "requires": {
+    "seafood": 1,
+    "salty": 1
+  },
+  "effects": [
+    {
+      "effect": "minecraft:dolphins_grace",
+      "duration_ticks": 360,
+      "amplifier": 0
+    }
+  ]
+}

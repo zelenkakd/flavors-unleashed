@@ -2,6 +2,11 @@
   "replace": false,
   "values": [
     "minecraft:rotten_flesh",
-    "minecraft:chicken"
+    "minecraft:chicken",
+    "minecraft:poisonous_potato",
+    {
+      "id": "#c:foods/food_poisoning",
+      "required": false
+    }
   ]
 }
